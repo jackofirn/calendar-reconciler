@@ -1,0 +1,4 @@
+id,title,start,end,duration_minutes,location,busy,reminders,recurrence,exdates
+essay-1,Essay draft due,2027-02-05T17:00,,30,,yes,1440;60,,
+club,Robotics club,2027-01-19T18:30,,90,Room 101,yes,,FREQ=WEEKLY;BYDAY=TU;UNTIL=20270427,2027-03-16
+trip,Museum trip,2027-03-20,2027-03-21,,,no,,,

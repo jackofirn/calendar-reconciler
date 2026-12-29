@@ -1,0 +1,24 @@
+# Every setting there is. `calendar-reconciler init` writes a shorter one with a random name.
+name = "example-list"             # marks this list's events; don't change it once connected
+timezone = "America/New_York"     # for items that don't name their own
+default_duration_minutes = 30
+
+[source]
+type = "csv"                      # json, csv or sqlite
+path = "items.csv"                # relative to this file
+# For type = "sqlite" (opened read-only):
+# query = "SELECT * FROM tasks WHERE due_at IS NOT NULL AND done = 0"
+# [source.columns]                # field = "the name your file or table uses"
+# title = "task_name"
+# start = "due_at"
+
+[calendar]
+title = "Example list"            # name of the separate calendar that gets created
+allow_primary = false             # true: write into your main calendar instead
+
+[safety]
+max_delete_share = 0.25
+
+[feed]
+title = "Example list"
+# public_url = "https://calendar.example.com"
